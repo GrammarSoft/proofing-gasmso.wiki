@@ -67,17 +67,13 @@ However, some error types are meaningful to the code because Options affect them
 * `@check!`: Unknown other word.
 
 ## Token Merging
-Our backends may merge tokens by gluing them with `=`, e.g. `United=Kingdom`. Our frontends will turn the = back into a space. Using `=` is not required in the token list, because `\t` delimits that clearly. But it would be required in the suggestion, because those are space-delimited. Or we can define that it's all tab-delimited, where the first field is the token. E.g., it would be valid to return an analysis of
+Our backends may merge tokens by gluing them with `=`, e.g. `United=Kingdom`. Our frontends will turn the = back into a space. Using `=` is not required in the token list, because `\t` delimits that clearly. But it would be required in the suggestion, because those are space-delimited. E.g., it would be valid to return an analysis of
 ````
 United=Kingdoms    <R:United=Kingdom> @sg
 ````
 or
 ````
 United Kingdoms    <R:United=Kingdom> @sg
-````
-or
-````
-United Kingdoms    <R:United Kingdom>    @sg
 ````
 
 ## Token Joining
