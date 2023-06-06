@@ -10,7 +10,8 @@ Modern add-ins cannot affect how the document is displayed, beyond setting the s
 
 This sucks, and I've opened feature requests at both Google and MS about it:
 - https://issuetracker.google.com/issues/37938468
-- https://officespdev.uservoice.com/forums/224641-feature-requests-and-feedback/suggestions/10475778-proofing-tool-api
+- https://techcommunity.microsoft.com/t5/microsoft-365-developer-platform/proofing-tool-api-spelling-grammar-punctuation-hyphenation/idi-p/3052575
+- ( http://web.archive.org/web/20201021221732/https://officespdev.uservoice.com/forums/224641-feature-requests-and-feedback/suggestions/10475778-proofing-tool-api )
 
 Modern add-ins are also only HTML5, so any communication with servers must be via HTTP - luckily this includes WebSockets, but it's still a hindrance to running the tools offline. The offline version would have to run a full HTTP daemon locally and the add-in would need to be directed at some magic local port. It's doable, but fragile.
 
